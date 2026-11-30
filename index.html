@@ -3,32 +3,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Sweet Spots | Home</title>
+    <meta name="theme-color" content="#071018">
+    <meta name="description" content="The Sweet Spots are an R&B, soul, and funk band from San Luis Obispo. Book the band, hear the records, and see upcoming shows.">
+    <title>The Sweet Spots</title>
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Raleway:wght@400;600&display=swap" rel="stylesheet">
-    <link rel="preload" as="image" href="BandLogo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,620&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="preload" as="image" href="photos/crowd.jpg">
 </head>
 <body>
-    <header class="hero site-header">
-        <div class="overlay"></div>
-
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
         <div class="top-bar">
             <div class="logo">
                 <img src="BandLogo.png" alt="The Sweet Spots">
-                <p>R&B / Soul / Funk</p>
+                <p>R&amp;B / Soul / Funk</p>
             </div>
-
             <div class="top-bar-center">
-                <img src="BandLogo.png" class="top-bar-logo" alt="The Sweet Spots">
+                <img src="BandLogo.png" class="top-bar-logo" alt="">
             </div>
-
             <details class="nav-dropdown">
                 <summary class="nav-dropdown-toggle">
                     <span>Menu</span>
                     <span class="hamburger" aria-hidden="true"></span>
                 </summary>
-                <nav class="nav-dropdown-menu">
-                    <a href="index.html">Home</a>
+                <nav class="nav-dropdown-menu" aria-label="Site">
+                    <a href="index.html" aria-current="page">Home</a>
                     <a href="#bio">Bio</a>
                     <a href="#contact">Contact</a>
                     <a href="music.html">Music</a>
@@ -38,104 +39,105 @@
         </div>
     </header>
 
-    <!-- Show Announcement -->
-    <section id="show-announcement" class="show-announcement">
-        <h2>Upcoming Shows!!!</h2>
-        <div class="announcement-content">
-            <div class="show-flyers">
-                <div class="show-flyer-card">
-                    <div class="flyer-container">
-                        <img src="BrunoMarsNight2.PNG" alt="Bruno Mars Night show" class="show-flyer">
-                    </div>
-                    <!-- Replace href with ticket URL -->
-                    <a href="https://my805tix.com/e/bruno-mars-night-of-tribute-with-the-sweet-spots" target="_blank">Get Tickets</a>
-                </div>
-                <div class="show-flyer-card">
-                    <div class="flyer-container">
-                        <img src="SS_IMVA.PNG" alt="IMVA show" class="show-flyer">
-                    </div>
-                    <!-- Replace href with ticket URL -->
-                    <a href="https://www.tixr.com/groups/thesiren/events/the-sweet-spots-with-imva-211367" target="_blank">Get Tickets</a>
+    <main id="main">
+        <section class="hero">
+            <div class="hero-copy">
+                <h1>The Sweet Spots</h1>
+                <p>R&amp;B, soul, and funk from San Luis Obispo.</p>
+                <div class="hero-actions">
+                    <a class="button" href="#contact">Book the band</a>
+                    <a class="text-link" href="calendar.html">See upcoming shows</a>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section id="bio">
-        <h2>About The Sweet Spots</h2>
-        <p>
-            The Sweet Spots are a rising young R&B/Soul/Funk band based in San Luis Obispo, California. Inspired by modern artists like Bruno Mars as well as classic Motown records, they bring a fresh yet timeless energy to every performance. Known for their infectious grooves, rich three-part harmonies, and outstanding musicianship, The Sweet Spots have quickly become a local favorite along the Central Coast. From humble beginnings playing laid-back sets in coffee shops, they’ve grown to headline venues such as The Siren, Sensorio, and Libertine Brewing Co. While the band’s core features five members, they often expand with a three-piece horn section for their most high-energy shows. This versatility makes them equally equipped to perform at wineries, private events, weddings, bars, and large concert stages. Whether locking in tight harmonies or layering in bold horn lines, The Sweet Spots deliver an unforgettable live experience that keeps audiences coming back for more.
-        </p>
-    </section>
-
-    <section id="band">
-        <h2>Meet the Band</h2>
-
-        <div class="band-members">
-            <div class="member">
-                <img src="Ben.jpg" alt="Ben Geil - Bass">
-                <h3>Ben Geil</h3>
-                <p>Bass / Vocals</p>
+        <section class="reel" aria-label="Photographs from live shows">
+            <div class="reel-track">
+                <div class="frame"><img src="photos/guitar-red.jpg" alt="Guitarist playing under red stage lights" width="1350" height="1800"></div>
+                <div class="frame"><img src="photos/vocal-warm.jpg" alt="Singer at the microphone in warm light" width="1350" height="1800"></div>
+                <div class="frame"><img src="photos/drums.jpg" alt="Drummer mid-stroke under amber lights" width="1350" height="1800"></div>
+                <div class="frame"><img src="photos/sax.jpg" alt="Saxophone solo on stage" width="1350" height="1800"></div>
+                <div class="frame"><img src="photos/harmonies.jpg" alt="Two vocalists singing together" width="1800" height="1350"></div>
+                <div class="frame"><img src="photos/trombone.jpg" alt="Trombone player in blue and amber light" width="1350" height="1800"></div>
+                <div class="frame"><img src="photos/bass.jpg" alt="Bass player singing into a microphone" width="1350" height="1800"></div>
+                <div class="frame"><img src="photos/guitar-purple.jpg" alt="Guitarist in purple stage light" width="1200" height="1800"></div>
             </div>
+        </section>
 
-            <div class="member">
-            <img src="Ryan.jpg" alt="Member 2">
-            <h3>Ryan Nolan</h3>
-            <p>Guitar / Vocals</p>
-            </div>
-
-            <div class="member">
-            <img src="William.jpg" alt="Member 3">
-            <h3>William Hartman</h3>
-            <p>Drums</p>
-            </div>
-
-            <div class="member">
-            <img src="Will.jpg" alt="Member 4">
-            <h3>Will Last</h3>
-            <p>Keys / Alto Sax</p>
-            </div>
-
-            <div class="member">
-            <img src="Colleen.png" alt="Member 5">
-            <h3>Colleen Rhatigan</h3>
-            <p>Vocals</p>
-            </div>
-        </div>
-    </section>
-    
-<!-- CONTACT -->
-    <section id="contact">
-        <h2>Contact</h2>
-        <div class="social-media">
-            <div class="social-media-box">
-                <h3>Instagram</h3>
-                <div class="contact-icon-wrapper">
-                    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/instagram.svg" alt="Instagram" class="contact-icon instagram-icon">
+        <section id="bio">
+            <div class="split-grid">
+                <img src="photos/vocal-red.jpg" alt="Vocalist singing in red light" width="1350" height="1800">
+                <div class="prose">
+                    <h2>About the band</h2>
+                    <p>The Sweet Spots are a rising young R&amp;B, soul, and funk band based in San Luis Obispo, California. Inspired by modern artists like Bruno Mars as well as classic Motown records, they bring a fresh yet timeless energy to every performance.</p>
+                    <p>Known for their grooves, three-part harmonies, and musicianship, they have grown from coffee-shop sets to rooms such as The Siren, Sensorio, and Libertine Brewing Co. The core is five players, often joined by a three-piece horn section.</p>
+                    <p>That range fits wineries, private events, weddings, bars, and concert stages.</p>
                 </div>
-                <p><a href="https://instagram.com/thesweetspotsslo/" target="_blank">@thesweetspotsslo</a></p>
             </div>
-            <div class="social-media-box">
-                <h3>
-                    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/gmail.svg" alt="Gmail" class="contact-icon">
-                    Email:
-                </h3>
-                <a href="mailto:thesweetspotsslo@gmail.com">thesweetspotsslo@gmail.com</a>
-                <p>Feel free to email us for music inquiries/bookings! </p>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <section>
-        <h3>Join Our Mailing List</h3>
-            <iframe 
-                src="https://docs.google.com/forms/d/e/1FAIpQLSdJjLfqtvVK3dPtgCCwb_UkGlN8f6SsIYbVkt1Uj3Lr1PB_iA/viewform?embedded=true" 
-                width="640" height="832" frameborder="0" marginheight="0" marginwidth="0">Loading…
+        <section id="band">
+            <div class="wrap">
+                <h2>The band</h2>
+            </div>
+            <div class="band">
+                <article class="member">
+                    <img src="photos/ben.jpg" alt="Ben Geil" width="675" height="900">
+                    <h3>Ben Geil</h3>
+                    <p>Bass / Vocals</p>
+                </article>
+                <article class="member">
+                    <img src="photos/ryan.jpg" alt="Ryan Nolan" width="900" height="675">
+                    <h3>Ryan Nolan</h3>
+                    <p>Guitar / Vocals</p>
+                </article>
+                <article class="member">
+                    <img src="photos/william.jpg" alt="William Hartman" width="900" height="675">
+                    <h3>William Hartman</h3>
+                    <p>Drums</p>
+                </article>
+                <article class="member">
+                    <img src="photos/will.jpg" alt="Will Last" width="900" height="654">
+                    <h3>Will Last</h3>
+                    <p>Keys / Alto Sax</p>
+                </article>
+                <article class="member">
+                    <img src="photos/colleen.jpg" alt="Colleen Rhatigan" width="675" height="900">
+                    <h3>Colleen Rhatigan</h3>
+                    <p>Vocals</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="contact-row">
+                <div>
+                    <h2>Contact</h2>
+                    <p class="prose">Email for bookings and music inquiries.</p>
+                </div>
+                <div>
+                    <h3>Email</h3>
+                    <p><a href="mailto:thesweetspotsslo@gmail.com">thesweetspotsslo@gmail.com</a></p>
+                    <h3>Instagram</h3>
+                    <p><a href="https://instagram.com/thesweetspotsslo/" target="_blank" rel="noopener noreferrer">@thesweetspotsslo</a></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="mail" id="list">
+            <h2>Mailing list</h2>
+            <iframe
+                src="https://docs.google.com/forms/d/e/1FAIpQLSdJjLfqtvVK3dPtgCCwb_UkGlN8f6SsIYbVkt1Uj3Lr1PB_iA/viewform?embedded=true"
+                title="Join the Sweet Spots mailing list"
+                width="640"
+                height="832">Loading…
             </iframe>
-    </section>
+        </section>
+    </main>
 
     <footer>
-        <p>&copy; 2025 The Sweet Spots | All Rights Reserved</p>
+        <p>Photographs from live shows.</p>
+        <p>&copy; 2026 The Sweet Spots</p>
     </footer>
 </body>
 </html>
