@@ -34,3 +34,19 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Dinner RSVP
+
+In a second terminal in `web`, run `node --env-file=.env.dinner.local server/dinner.mjs`
+alongside `npm run dev`. If the local env file is missing, create it with
+`DINNER_HOST_PASSWORD` set to a unique random password of at least 16 characters.
+The invitation is at `/dinner/`. Open `/dinner/guests/` and enter that password
+to see the guest list. Responses are saved to `.dinner-data/responses.sqlite`.
+
+For GitHub Pages, run the RSVP service on a Node 22+ host with an HTTPS endpoint
+and durable disk. Set `DINNER_HOST_PASSWORD` as a server secret, set
+`DINNER_DB_PATH` to a path on the durable disk, and set `DINNER_SITE_ORIGIN`
+to the Pages origin (scheme and hostname, without the repository path).
+Set the GitHub Actions repository variable `NEXT_PUBLIC_DINNER_API_URL`
+to the service's HTTPS URL before building the Pages site. Keep the local
+preview and live service on separate databases.

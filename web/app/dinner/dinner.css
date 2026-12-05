@@ -1,0 +1,75 @@
+:root:has(.dinner-page) body > :is(.site-header, footer) { display: none; }
+.dinner-page { padding: 2rem var(--gutter) 4rem; min-height: 100vh; }
+.dinner-shell { max-width: 1440px; margin: auto; }
+.dinner-screen { animation: dinner-screen-enter 400ms ease-out both; }
+@keyframes dinner-screen-enter {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.dinner-layout { display: grid; grid-template-columns: 1.08fr .92fr; gap: clamp(2rem, 6vw, 6rem); align-items: center; padding: 3rem 0; }
+.dinner-copy { max-width: 740px; }
+.dinner-page h1 { font-size: clamp(2.8rem, 5.8vw, 6.5rem); line-height: .98; letter-spacing: -.045em; }
+.dinner-invitation-copy {
+  container-type: inline-size;
+  min-width: 0;
+  text-align: center;
+}
+
+.dinner-page h1.dinner-invitation-title {
+  font-size: min(12cqi, 6rem);
+  line-height: 1;
+}
+
+.dinner-invitation-title span { white-space: nowrap; }
+.dinner-title-opening { font-size: min(6cqi, 2.75rem); }
+.dinner-title-accent { color: var(--brass); }
+ .dinner-title-line { display: block; }
+.dinner-opening { position: fixed; inset: 0; z-index: 40; display: grid; place-items: center; overflow: hidden; background: var(--night); animation: dinner-opening-exit 700ms ease 4.9s both; }
+.dinner-opening-words { width: min(90vw, 1100px); text-align: center; font: 500 min(11vw, 11vh, 8rem)/1 var(--display); letter-spacing: -.045em; }
+.dinner-opening-words .dinner-title-opening { font-size: .55em; }
+.dinner-opening-words .dinner-title-line { white-space: nowrap; animation: dinner-impact 600ms cubic-bezier(.2,.7,.2,1) both; }
+.dinner-opening-words .dinner-title-line:nth-child(2) { animation-delay: 1s; }
+.dinner-opening-words .dinner-title-line:nth-child(3) { animation-delay: 2s; }
+.dinner-opening-words .dinner-title-line:nth-child(4) { animation-delay: 2.5s; }
+.dinner-opening-words .dinner-title-line:nth-child(5) { animation-delay: 3s; }
+.dinner-opening-words .dinner-title-line:nth-child(6) { animation-delay: 4s; }
+.dinner-invitation-layout { animation: dinner-reveal 700ms ease 4.9s both; }
+.dinner-invitation-layout .dinner-cutout { animation: dinner-cutout-arrive 800ms cubic-bezier(.2,.7,.2,1) 5.15s both; }
+@keyframes dinner-opening-exit { from { opacity: 1; visibility: visible; } to { opacity: 0; visibility: hidden; } }
+@keyframes dinner-reveal { from { opacity: 0; visibility: hidden; } to { opacity: 1; visibility: visible; } }
+@keyframes dinner-cutout-arrive { 0% { opacity: 0; transform: translate3d(35px, -90px, 0) scale(1.15) rotate(-4deg); } 65% { opacity: 1; transform: translate3d(0, 5px, 0) scale(.97); } 100% { opacity: 1; transform: none; } }
+@keyframes dinner-impact {
+  0% { opacity: 0; transform: translate3d(35px, -100px, 0) scale(1.5) rotate(-6deg); }
+  55% { opacity: 1; transform: translate3d(0, 3px, 0) scale(.92); }
+  72% { transform: translate3d(0, -5px, 0) scale(1.04); }
+  100% { opacity: 1; transform: none; }
+}
+.dinner-invitation-copy .dinner-details { justify-content: center; }
+.dinner-invitation-copy .dinner-button { justify-content: center; }
+.dinner-details { display: flex; gap: clamp(2rem, 5vw, 5rem); margin: 2.3rem 0 1.6rem; padding: 1.3rem 0; border-block: 1px solid var(--line); }
+.dinner-details p { margin: 0; }
+.dinner-photo { position: relative; min-height: 660px; height: min(75vh, 850px); overflow: hidden; background: var(--navy); }
+.dinner-photo img { object-fit: cover; object-position: center 35%; }
+.dinner-cutout { background: transparent; }
+.dinner-cutout img { object-fit: contain; object-position: center bottom; }
+.dinner-button { display: inline-flex; align-items: center; justify-content: space-between; gap: 3rem; background: var(--brass); color: var(--night); border: 1px solid var(--brass); padding: 1rem 1.3rem; min-height: 54px; font: inherit; font-weight: 700; cursor: pointer; transition: transform .2s, background .2s; }
+.dinner-button:hover { transform: translateY(-2px); background: var(--paper); }
+.dinner-button:active { transform: translateY(0); }
+.dinner-form-wrap { max-width: 720px; padding: 5rem 0; }
+.dinner-form-wrap h1 { font-size: clamp(3.5rem, 7vw, 6rem); }
+.dinner-form-wrap form { margin-top: 2.5rem; }
+.dinner-form-wrap fieldset { border: 0; padding: 0; margin: 0 0 1.7rem; }
+.dinner-form-wrap legend, .dinner-label { display: block; font-size: .85rem; font-weight: 700; margin-bottom: .7rem; }
+.dinner-choices { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; }
+.dinner-choices label { display: flex; align-items: center; gap: .7rem; border: 1px solid var(--line); padding: 1rem; min-height: 58px; cursor: pointer; }
+.dinner-choices label.selected { border-color: var(--brass); background: var(--navy); }
+.dinner-choices input { accent-color: var(--brass); }
+.dinner-input { display: block; width: 100%; padding: .9rem; margin-bottom: 1.5rem; border: 1px solid var(--line); border-radius: 0; background: var(--navy); color: var(--paper); font: inherit; }
+.dinner-back { display: block; min-height: 44px; padding: .5rem 0; margin-top: 1rem; background: none; border: 0; color: var(--paper); font: inherit; text-decoration: underline; cursor: pointer; }
+@media (max-width: 760px) { .dinner-page { padding-top: 0; } .dinner-layout { grid-template-columns: 1fr; gap: 2rem; padding: 2.5rem 0; } .dinner-page h1 { font-size: clamp(2.7rem, 10vw, 4.5rem); } .dinner-photo { min-height: 0; height: 110vw; max-height: 650px; } .dinner-details { gap: 1.5rem; flex-wrap: wrap; } .dinner-form-wrap { padding: 3rem 0; } .dinner-choices { grid-template-columns: 1fr; } .dinner-button { width: 100%; } }
+@media (prefers-reduced-motion: reduce) { .dinner-button { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .dinner-opening { display: none; } .dinner-screen, .dinner-invitation-layout, .dinner-invitation-layout .dinner-cutout { animation: none; } }
+.dinner-guest-list { margin-top: 2.5rem; overflow-wrap: anywhere; }
+.dinner-guest-list h2 { font-size: 1.65rem; }
+.dinner-guest-list ul { padding-inline-start: 1.2rem; }
+.dinner-button:disabled { opacity: .65; cursor: wait; }
