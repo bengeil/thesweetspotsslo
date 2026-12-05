@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import DinnerInvitation from "./invitation";
 
-const title = "Sweet Spots & Friends Dinner";
+const title = "Sweet Spots & Friends Dinner RSVP";
 const description = "Thursday, December 17 at 7 PM. RSVP for dinner.";
 const site = "https://bengeil.github.io/thesweetspotsslo";
 const image = {
